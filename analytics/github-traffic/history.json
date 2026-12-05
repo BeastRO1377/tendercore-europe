@@ -167,9 +167,20 @@
       "workflow_runs": 0
     },
     "2026-12-03": {
+      "clones": 4,
+      "unique_cloners": 4,
+      "unique_visitors": 1,
+      "views": 14,
       "workflow_runs": 0
     },
     "2026-12-04": {
+      "clones": 16,
+      "unique_cloners": 10,
+      "unique_visitors": 1,
+      "views": 1,
+      "workflow_runs": 0
+    },
+    "2026-12-05": {
       "workflow_runs": 0
     }
   },
@@ -1079,6 +1090,88 @@
       "stars": 0,
       "views_14d": {
         "count": 115,
+        "uniques": 2
+      }
+    },
+    "2026-12-05": {
+      "captured_at_utc": "2026-12-05T11:58:40Z",
+      "clones_14d": {
+        "count": 342,
+        "uniques": 138
+      },
+      "forks": 0,
+      "popular_paths_14d": [
+        {
+          "count": 21,
+          "path": "/BeastRO1377/tendercore-europe",
+          "title": "Overview",
+          "uniques": 2
+        },
+        {
+          "count": 16,
+          "path": "/BeastRO1377/tendercore-europe/graphs/traffic",
+          "title": "/graphs/traffic",
+          "uniques": 1
+        },
+        {
+          "count": 13,
+          "path": "/BeastRO1377/tendercore-europe/pulse",
+          "title": "/pulse",
+          "uniques": 1
+        },
+        {
+          "count": 9,
+          "path": "/BeastRO1377/tendercore-europe/tree/main",
+          "title": "/tree/main",
+          "uniques": 1
+        },
+        {
+          "count": 5,
+          "path": "/BeastRO1377/tendercore-europe/tree/main/analytics/github-traffic",
+          "title": "/tree/main/analytics/github-traffic",
+          "uniques": 1
+        },
+        {
+          "count": 4,
+          "path": "/BeastRO1377/tendercore-europe/blob/main/analytics/github-traffic/report.md",
+          "title": "/blob/main/analytics/github-traffic/report.md",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/actions/runs/45406567431",
+          "title": "/actions/runs/45406567431",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/usage",
+          "title": "/actions/metrics/usage",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/actions/runs/45406567431/job/138488781675",
+          "title": "/actions/runs/45406567431/job/138488781675",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/branches",
+          "title": "/branches",
+          "uniques": 1
+        }
+      ],
+      "referrers_14d": [
+        {
+          "count": 10,
+          "referrer": "github.com",
+          "uniques": 1
+        }
+      ],
+      "stars": 0,
+      "views_14d": {
+        "count": 110,
         "uniques": 2
       }
     }
