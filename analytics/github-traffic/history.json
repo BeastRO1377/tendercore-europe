@@ -244,9 +244,20 @@
       "workflow_runs": 0
     },
     "2026-12-14": {
+      "clones": 14,
+      "unique_cloners": 8,
+      "unique_visitors": 1,
+      "views": 5,
       "workflow_runs": 0
     },
     "2026-12-15": {
+      "clones": 3,
+      "unique_cloners": 3,
+      "unique_visitors": 0,
+      "views": 0,
+      "workflow_runs": 0
+    },
+    "2026-12-16": {
       "workflow_runs": 0
     }
   },
@@ -2058,6 +2069,88 @@
       "stars": 0,
       "views_14d": {
         "count": 50,
+        "uniques": 1
+      }
+    },
+    "2026-12-16": {
+      "captured_at_utc": "2026-12-16T14:24:55Z",
+      "clones_14d": {
+        "count": 207,
+        "uniques": 95
+      },
+      "forks": 0,
+      "popular_paths_14d": [
+        {
+          "count": 7,
+          "path": "/BeastRO1377/tendercore-europe/graphs/traffic",
+          "title": "/graphs/traffic",
+          "uniques": 1
+        },
+        {
+          "count": 6,
+          "path": "/BeastRO1377/tendercore-europe/pulse",
+          "title": "/pulse",
+          "uniques": 1
+        },
+        {
+          "count": 5,
+          "path": "/BeastRO1377/tendercore-europe",
+          "title": "Overview",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/usage",
+          "title": "/actions/metrics/usage",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/blob/main/analytics/github-traffic/report.md",
+          "title": "/blob/main/analytics/github-traffic/report.md",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/graphs/commit-activity",
+          "title": "/graphs/commit-activity",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/community",
+          "title": "/community",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/tree/main/.github/workflows",
+          "title": "/tree/main/.github/workflows",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/tree/main/analytics/github-traffic",
+          "title": "/tree/main/analytics/github-traffic",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/performance",
+          "title": "/actions/metrics/performance",
+          "uniques": 1
+        }
+      ],
+      "referrers_14d": [
+        {
+          "count": 4,
+          "referrer": "github.com",
+          "uniques": 1
+        }
+      ],
+      "stars": 0,
+      "views_14d": {
+        "count": 46,
         "uniques": 1
       }
     }
