@@ -1,21 +1,22 @@
 # TenderCore Europe — GitHub Traffic History
 
-Latest snapshot: **2026-12-15** (UTC). Reporting interval: **2026-11-16–2026-12-15**.
+Latest snapshot: **2026-12-16** (UTC). Reporting interval: **2026-11-17–2026-12-16**.
 
-- Recorded page views over 30 calendar days: **154**.
-- Recorded full clones over 30 calendar days: **558**.
-- Days with traffic observations: **28** (missing dates are not zero).
+- Recorded page views over 30 calendar days: **157**.
+- Recorded full clones over 30 calendar days: **575**.
+- Days with traffic observations: **29** (missing dates are not zero).
 - Peak clone day: **2026-11-24** with **88** clones.
 - Latest rolling 14-day unique visitors: **1**.
-- Latest rolling 14-day unique cloners: **110**.
+- Latest rolling 14-day unique cloners: **95**.
 - Repository stars at snapshot: **0**; forks: **0**.
 
 ## Observations by UTC day
 
 | Date | Views | Daily unique visitors | Full clones | Daily unique cloners | Other Actions runs |
 |---|---:|---:|---:|---:|---:|
-| 2026-12-15 | — | — | — | — | 0 |
-| 2026-12-14 | — | — | — | — | 0 |
+| 2026-12-16 | — | — | — | — | 0 |
+| 2026-12-15 | 0 | 0 | 3 | 3 | 0 |
+| 2026-12-14 | 5 | 1 | 14 | 8 | 0 |
 | 2026-12-13 | 0 | 0 | 2 | 2 | 0 |
 | 2026-12-12 | 0 | 0 | 21 | 14 | 0 |
 | 2026-12-11 | 4 | 1 | 6 | 3 | 0 |
@@ -43,13 +44,12 @@ Latest snapshot: **2026-12-15** (UTC). Reporting interval: **2026-11-16–2026-1
 | 2026-11-19 | 3 | 1 | 0 | 0 | 0 |
 | 2026-11-18 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-17 | 0 | 0 | 0 | 0 | 0 |
-| 2026-11-16 | 2 | 1 | 0 | 0 | 0 |
 
 ## Top referrers (latest 14-day rolling window)
 
 | Referrer | Views | Unique visitors |
 |---|---:|---:|
-| github.com | 6 | 1 |
+| github.com | 4 | 1 |
 
 ## Interpretation and limitations
 
