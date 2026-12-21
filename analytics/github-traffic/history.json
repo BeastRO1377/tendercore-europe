@@ -286,6 +286,13 @@
       "workflow_runs": 0
     },
     "2026-12-20": {
+      "clones": 15,
+      "unique_cloners": 7,
+      "unique_visitors": 2,
+      "views": 2,
+      "workflow_runs": 0
+    },
+    "2026-12-21": {
       "workflow_runs": 0
     }
   },
@@ -2508,6 +2515,88 @@
       "views_14d": {
         "count": 39,
         "uniques": 2
+      }
+    },
+    "2026-12-21": {
+      "captured_at_utc": "2026-12-21T10:36:38Z",
+      "clones_14d": {
+        "count": 257,
+        "uniques": 105
+      },
+      "forks": 0,
+      "popular_paths_14d": [
+        {
+          "count": 6,
+          "path": "/BeastRO1377/tendercore-europe",
+          "title": "Overview",
+          "uniques": 3
+        },
+        {
+          "count": 5,
+          "path": "/BeastRO1377/tendercore-europe/graphs/traffic",
+          "title": "/graphs/traffic",
+          "uniques": 1
+        },
+        {
+          "count": 5,
+          "path": "/BeastRO1377/tendercore-europe/pulse",
+          "title": "/pulse",
+          "uniques": 1
+        },
+        {
+          "count": 4,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/usage",
+          "title": "/actions/metrics/usage",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/network",
+          "title": "/network",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/performance",
+          "title": "/actions/metrics/performance",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/commits",
+          "title": "/commits",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/community",
+          "title": "/community",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/forks",
+          "title": "/forks",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/graphs/contributors",
+          "title": "/graphs/contributors",
+          "uniques": 1
+        }
+      ],
+      "referrers_14d": [
+        {
+          "count": 5,
+          "referrer": "github.com",
+          "uniques": 2
+        }
+      ],
+      "stars": 0,
+      "views_14d": {
+        "count": 41,
+        "uniques": 3
       }
     }
   }
