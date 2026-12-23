@@ -300,6 +300,13 @@
       "workflow_runs": 0
     },
     "2026-12-22": {
+      "clones": 9,
+      "unique_cloners": 5,
+      "unique_visitors": 0,
+      "views": 0,
+      "workflow_runs": 0
+    },
+    "2026-12-23": {
       "workflow_runs": 0
     }
   },
@@ -2611,6 +2618,88 @@
       "clones_14d": {
         "count": 284,
         "uniques": 116
+      },
+      "forks": 0,
+      "popular_paths_14d": [
+        {
+          "count": 6,
+          "path": "/BeastRO1377/tendercore-europe",
+          "title": "Overview",
+          "uniques": 3
+        },
+        {
+          "count": 6,
+          "path": "/BeastRO1377/tendercore-europe/pulse",
+          "title": "/pulse",
+          "uniques": 1
+        },
+        {
+          "count": 5,
+          "path": "/BeastRO1377/tendercore-europe/graphs/traffic",
+          "title": "/graphs/traffic",
+          "uniques": 1
+        },
+        {
+          "count": 4,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/usage",
+          "title": "/actions/metrics/usage",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/network",
+          "title": "/network",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/performance",
+          "title": "/actions/metrics/performance",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/commits",
+          "title": "/commits",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/community",
+          "title": "/community",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/forks",
+          "title": "/forks",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/graphs/contributors",
+          "title": "/graphs/contributors",
+          "uniques": 1
+        }
+      ],
+      "referrers_14d": [
+        {
+          "count": 5,
+          "referrer": "github.com",
+          "uniques": 2
+        }
+      ],
+      "stars": 1,
+      "views_14d": {
+        "count": 42,
+        "uniques": 3
+      }
+    },
+    "2026-12-23": {
+      "captured_at_utc": "2026-12-23T10:01:45Z",
+      "clones_14d": {
+        "count": 233,
+        "uniques": 102
       },
       "forks": 0,
       "popular_paths_14d": [
