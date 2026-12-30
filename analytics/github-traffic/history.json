@@ -349,6 +349,13 @@
       "workflow_runs": 0
     },
     "2026-12-29": {
+      "clones": 6,
+      "unique_cloners": 3,
+      "unique_visitors": 0,
+      "views": 0,
+      "workflow_runs": 0
+    },
+    "2026-12-30": {
       "workflow_runs": 0
     }
   },
@@ -3234,6 +3241,88 @@
       "clones_14d": {
         "count": 331,
         "uniques": 118
+      },
+      "forks": 0,
+      "popular_paths_14d": [
+        {
+          "count": 7,
+          "path": "/BeastRO1377/tendercore-europe",
+          "title": "Overview",
+          "uniques": 4
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/graphs/traffic",
+          "title": "/graphs/traffic",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/BeastRO1377/tendercore-europe/pulse",
+          "title": "/pulse",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/commits",
+          "title": "/commits",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/network",
+          "title": "/network",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/performance",
+          "title": "/actions/metrics/performance",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/actions/metrics/usage",
+          "title": "/actions/metrics/usage",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/forks",
+          "title": "/forks",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/graphs/contributors",
+          "title": "/graphs/contributors",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/stargazers",
+          "title": "/stargazers",
+          "uniques": 1
+        }
+      ],
+      "referrers_14d": [
+        {
+          "count": 5,
+          "referrer": "github.com",
+          "uniques": 2
+        }
+      ],
+      "stars": 1,
+      "views_14d": {
+        "count": 22,
+        "uniques": 4
+      }
+    },
+    "2026-12-30": {
+      "captured_at_utc": "2026-12-30T10:46:12Z",
+      "clones_14d": {
+        "count": 334,
+        "uniques": 117
       },
       "forks": 0,
       "popular_paths_14d": [
