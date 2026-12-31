@@ -1,20 +1,21 @@
 # TenderCore Europe — GitHub Traffic History
 
-Latest snapshot: **2026-12-30** (UTC). Reporting interval: **2026-12-01–2026-12-30**.
+Latest snapshot: **2026-12-31** (UTC). Reporting interval: **2026-12-02–2026-12-31**.
 
-- Recorded page views over 30 calendar days: **71**.
-- Recorded full clones over 30 calendar days: **543**.
+- Recorded page views over 30 calendar days: **68**.
+- Recorded full clones over 30 calendar days: **557**.
 - Days with traffic observations: **29** (missing dates are not zero).
 - Peak clone day: **2026-12-24** with **72** clones.
 - Latest rolling 14-day unique visitors: **4**.
-- Latest rolling 14-day unique cloners: **117**.
+- Latest rolling 14-day unique cloners: **107**.
 - Repository stars at snapshot: **1**; forks: **0**.
 
 ## Observations by UTC day
 
 | Date | Views | Daily unique visitors | Full clones | Daily unique cloners | Other Actions runs |
 |---|---:|---:|---:|---:|---:|
-| 2026-12-30 | — | — | — | — | 0 |
+| 2026-12-31 | — | — | — | — | 0 |
+| 2026-12-30 | 0 | 0 | 16 | 9 | 0 |
 | 2026-12-29 | 0 | 0 | 6 | 3 | 0 |
 | 2026-12-28 | 0 | 0 | 11 | 8 | 0 |
 | 2026-12-27 | 0 | 0 | 17 | 9 | 0 |
@@ -43,7 +44,6 @@ Latest snapshot: **2026-12-30** (UTC). Reporting interval: **2026-12-01–2026-1
 | 2026-12-04 | 1 | 1 | 16 | 10 | 0 |
 | 2026-12-03 | 14 | 1 | 4 | 4 | 0 |
 | 2026-12-02 | 4 | 1 | 15 | 10 | 0 |
-| 2026-12-01 | 3 | 1 | 2 | 2 | 0 |
 
 ## Top referrers (latest 14-day rolling window)
 
