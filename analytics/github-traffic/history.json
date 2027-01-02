@@ -370,6 +370,13 @@
       "workflow_runs": 0
     },
     "2027-01-01": {
+      "clones": 23,
+      "unique_cloners": 13,
+      "unique_visitors": 0,
+      "views": 0,
+      "workflow_runs": 0
+    },
+    "2027-01-02": {
       "workflow_runs": 0
     }
   },
@@ -3540,6 +3547,52 @@
       "views_14d": {
         "count": 11,
         "uniques": 4
+      }
+    },
+    "2027-01-02": {
+      "captured_at_utc": "2027-01-02T10:25:00Z",
+      "clones_14d": {
+        "count": 306,
+        "uniques": 110
+      },
+      "forks": 0,
+      "popular_paths_14d": [
+        {
+          "count": 6,
+          "path": "/BeastRO1377/tendercore-europe",
+          "title": "Overview",
+          "uniques": 3
+        },
+        {
+          "count": 2,
+          "path": "/BeastRO1377/tendercore-europe/pulse",
+          "title": "/pulse",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/graphs/traffic",
+          "title": "/graphs/traffic",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/BeastRO1377/tendercore-europe/stargazers",
+          "title": "/stargazers",
+          "uniques": 1
+        }
+      ],
+      "referrers_14d": [
+        {
+          "count": 4,
+          "referrer": "github.com",
+          "uniques": 1
+        }
+      ],
+      "stars": 1,
+      "views_14d": {
+        "count": 10,
+        "uniques": 3
       }
     }
   }
